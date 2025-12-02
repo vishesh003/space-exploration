@@ -1,0 +1,20 @@
+body{
+    color:white;
+    background-image: url("https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdnozbWtxd2lmdXZteGtoZzdmc3dsajlpdjMyMDFtbWtsa3czZTdibCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3og0IFrHkIglEOg8Ba/giphy.gif");
+    background-size:cover;
+    text-align:center;
+    font-family: "Orbitron",sans-serif;
+}
+.btn{
+    padding: 6px 10px;
+    background-color: white;
+     font-family: "Orbitron",sans-serif;
+}
+
+
+#underline{
+    border-bottom: 4px solid white;
+}
+#main-logo{
+    width:100px
+}
